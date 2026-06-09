@@ -3,7 +3,7 @@ const { Server } = require("socket.io");
 function setupServer(server) {
     const io = new Server(server, {
         cors: {
-            origin: "*",
+            origin: "https://meetlite-frontend.vercel.app/",
         },
     });
 
